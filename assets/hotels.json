@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "El Aurassi Hotel",
+    "city": "Algiers, Algeria",
+    "price": 12000,
+    "rating": 4.5,
+    "image": "assets/images/hotel1.jpg",
+    "description": "A five-star landmark perched on the hills of Algiers with sweeping views over the Bay of Algiers and the Mediterranean Sea. Offers world-class dining, a spa, and elegant rooms."
+  },
+  {
+    "id": 2,
+    "name": "Sheraton Oran Hotel",
+    "city": "Oran, Algeria",
+    "price": 9500,
+    "rating": 4.3,
+    "image": "assets/images/hotel2.jpg",
+    "description": "A modern luxury hotel in the heart of Oran, close to the city's vibrant culture and historic sites. Features a rooftop pool, fitness center, and multiple restaurants."
+  },
+  {
+    "id": 3,
+    "name": "Le Méridien Constantine",
+    "city": "Constantine, Algeria",
+    "price": 8000,
+    "rating": 4.4,
+    "image": "assets/images/hotel3.jpg",
+    "description": "Located in the city of bridges, this stunning hotel offers breathtaking views of the Rhummel gorge. An unforgettable stay in one of Algeria's most dramatic landscapes."
+  },
+  {
+    "id": 4,
+    "name": "Tamanrasset Desert Lodge",
+    "city": "Tamanrasset, Algeria",
+    "price": 7500,
+    "rating": 4.7,
+    "image": "assets/images/hotel4.jpg",
+    "description": "Experience the magic of the Sahara in total comfort. Surrounded by the Hoggar mountains, this lodge offers stargazing, camel treks, and authentic Tuareg hospitality."
+  },
+  {
+    "id": 5,
+    "name": "Ibis Annaba",
+    "city": "Annaba, Algeria",
+    "price": 5500,
+    "rating": 4.1,
+    "image": "assets/images/hotel5.jpg",
+    "description": "A comfortable and affordable hotel near the beautiful beaches of Annaba. Perfect for both business and leisure travelers exploring the northeastern coast of Algeria."
+  }
+]
