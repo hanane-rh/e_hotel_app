@@ -1,3 +1,4 @@
+import 'package:e_hotel_app/screens/dashboard_screen.dart';
 import 'package:flutter/material.dart';
 import '../models/user.dart';
 import '../services/json_service.dart';
@@ -14,15 +15,15 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
-  bool _obscurePassword = true;
-  bool _isLoading = false;
+  bool _obscurePassword = true;//cache/affiche le mot de passe
+  bool _isLoading = false;//affiche un loader pendant la connexion
 
   void _login() async {
     setState(() => _isLoading = true);
 
     final email = _emailController.text.trim();
     final password = _passwordController.text;
-
+//Charger les utilisateurs depuis JSON
     final users = await JsonService.loadUsers();
     final user = users.firstWhere(
       (u) => u.email == email && u.password == password,
@@ -38,10 +39,13 @@ class _LoginScreenState extends State<LoginScreen> {
           backgroundColor: const Color(0xFFC9A84C),
         ),
       );
+      //changer d’écran. Remplace la page de login par la page de liste des hôtels
       Navigator.pushReplacement(
-        context,
-        MaterialPageRoute(builder: (_) => const HotelsListScreen()),
-      );
+  context,
+  MaterialPageRoute(
+    builder: (_) => DashboardScreen(userName: user.username),
+  ),
+);
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
@@ -63,18 +67,15 @@ class _LoginScreenState extends State<LoginScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Top icon
-                Container(
-                  width: 52,
-                  height: 52,
-                  decoration: BoxDecoration(
-                    color: const Color(0xFFC9A84C).withOpacity(0.15),
-                    borderRadius: BorderRadius.circular(14),
-                    border: Border.all(color: const Color(0xFFC9A84C), width: 1),
-                  ),
-                  child: const Icon(Icons.hotel, color: Color(0xFFC9A84C), size: 28),
-                ),
-                const SizedBox(height: 36),
+                // Top logo (no box)
+Image.asset(
+  'assets/images/logo2.png',
+  width: 90,
+  height: 90,
+  fit: BoxFit.contain,
+),
+
+const SizedBox(height: 36),
 
                 // Title
                 const Text(
@@ -194,7 +195,7 @@ class _LoginScreenState extends State<LoginScreen> {
     );
   }
 
-  Widget _buildLabel(String text) {
+  Widget _buildLabel(String text) {//petit texte (label) au-dessus des champs
     return Text(
       text,
       style: const TextStyle(
@@ -206,7 +207,7 @@ class _LoginScreenState extends State<LoginScreen> {
     );
   }
 
-  Widget _buildTextField({
+  Widget _buildTextField({ //champ de saisie
     required TextEditingController controller,
     required String hint,
     required IconData icon,

@@ -43,5 +43,50 @@
     "rating": 4.1,
     "image": "assets/images/hotel5.jpg",
     "description": "A comfortable and affordable hotel near the beautiful beaches of Annaba. Perfect for both business and leisure travelers exploring the northeastern coast of Algeria."
+  },
+  {
+    "id": 6,
+    "name": "Sofitel Tlemcen",
+    "city": "Tlemcen, Algeria",
+    "price": 10500,
+    "rating": 4.6,
+    "image": "assets/images/hotel6.png",
+    "description": "Nestled in the historic city of Tlemcen, this elegant five-star hotel blends Andalusian architecture with modern luxury. Enjoy landscaped gardens, an outdoor pool, and refined Algerian cuisine steps from the Grand Mosque."
+  },
+  {
+    "id": 7,
+    "name": "Bejaia Bay Resort",
+    "city": "Bejaia, Algeria",
+    "price": 6800,
+    "rating": 4.2,
+    "image": "assets/images/hotel7.png",
+    "description": "Perched above the turquoise waters of the Gulf of Bejaia, this resort offers direct beach access, water sports, and panoramic sea views. Ideal for a summer escape on Algeria's Kabylie coast."
+  },
+  {
+    "id": 8,
+    "name": "Ghardaia Oasis Hotel",
+    "city": "Ghardaia, Algeria",
+    "price": 5800,
+    "rating": 4.3,
+    "image": "assets/images/hotel8.png",
+    "description": "A tranquil retreat in the heart of the M'zab Valley, a UNESCO World Heritage Site. Inspired by traditional Mozabite architecture, it offers peaceful courtyards, artisan workshops, and access to ancient ksour."
+  },
+  {
+    "id": 9,
+    "name": "Sétif Grand Palace",
+    "city": "Sétif, Algeria",
+    "price": 7200,
+    "rating": 4.0,
+    "image": "assets/images/hotel9.png",
+    "description": "A contemporary business hotel in the commercial heart of Sétif, one of Algeria's fastest-growing cities. Featuring a conference centre, rooftop restaurant, and stylish rooms designed for comfort and productivity."
+  },
+  {
+    "id": 10,
+    "name": "Timgad Heritage Inn",
+    "city": "Batna, Algeria",
+    "price": 6200,
+    "rating": 4.4,
+    "image": "assets/images/hotel10.png",
+    "description": "A boutique inn near the legendary Roman ruins of Timgad, offering curated heritage tours, stone-walled rooms, and locally sourced Aurès mountain cuisine. A perfect base for history lovers exploring northeastern Algeria."
   }
 ]

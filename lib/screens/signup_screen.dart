@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/user.dart';
-import '../services/json_service.dart';
+import '../services/json_service.dart';//pour charger/sauvegarder les utilisateurs
 
 class SignupScreen extends StatefulWidget {
   const SignupScreen({super.key});
@@ -205,7 +205,7 @@ class _SignupScreenState extends State<SignupScreen> {
     );
   }
 
-  Widget _buildLabel(String text) {
+  Widget _buildLabel(String text) {//petit texte au-dessus des champs
     return Text(
       text,
       style: const TextStyle(
@@ -217,7 +217,7 @@ class _SignupScreenState extends State<SignupScreen> {
     );
   }
 
-  Widget _buildTextField({
+  Widget _buildTextField({////champ de saisie
     required TextEditingController controller,
     required String hint,
     required IconData icon,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'screens/login_screen.dart';
+import 'screens/Welcome.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,7 +15,7 @@ class MyApp extends StatelessWidget {
       title: 'E-Hotel App',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark(), // you can change later
-      home: const LoginScreen(),
+      home: const WelcomeScreen(),
     );
   }
 }

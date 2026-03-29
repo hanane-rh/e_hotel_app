@@ -16,7 +16,7 @@ class _HotelsListScreenState extends State<HotelsListScreen> {
   bool _hasError = false;
 
   @override
-  void initState() {
+  void initState() {//Elle appelle loadHotels() pour charger les données des hôtels dès que l'écran est affiché.
     super.initState();
     loadHotels();
   }
@@ -42,7 +42,7 @@ class _HotelsListScreenState extends State<HotelsListScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF0D1B2A),
-      appBar: AppBar(
+      appBar: AppBar(//Contient :bouton retour +titre "Hotels"
         backgroundColor: const Color(0xFF0D1B2A),
         elevation: 0,
         leading: IconButton(
@@ -60,6 +60,12 @@ class _HotelsListScreenState extends State<HotelsListScreen> {
         ),
       ),
       body: _isLoading
+      /*body: _isLoading
+    ? (UI loading)
+    : _hasError
+        ? (UI erreur)
+        : (UI liste)
+    */
           ? const Center(
               child: CircularProgressIndicator(color: Color(0xFFC9A84C)),
             )
@@ -71,10 +77,10 @@ class _HotelsListScreenState extends State<HotelsListScreen> {
                     style: TextStyle(color: Color(0xFF8899AA), fontSize: 14),
                   ),
                 )
-              : ListView.builder(
+              : ListView.builder(//cas succés : affiche la liste des hôtels
                   padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
-                  itemCount: hotels.length,
-                  itemBuilder: (context, index) {
+                  itemCount: hotels.length,//nombre d’hôtels
+                  itemBuilder: (context, index) {//Flutter va répéter ça pour chaque hôtel
                     final hotel = hotels[index];
                     return _HotelCard(
                       hotel: hotel,
@@ -99,10 +105,10 @@ class _HotelCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
+    return GestureDetector(//Toute la carte devient cliquable
       onTap: onTap,
       child: Container(
-        margin: const EdgeInsets.only(bottom: 16),
+        margin: const EdgeInsets.only(bottom: 16),//Ajoute espace entre les cartes
         decoration: BoxDecoration(
           color: const Color(0xFF162232),
           borderRadius: BorderRadius.circular(16),
